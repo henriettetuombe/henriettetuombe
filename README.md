@@ -4,12 +4,6 @@
 
 <img align="right" alt="Coding" width="400" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQwBawtA_J2tN9wZBs6UU5L7A09TWpzi-JkAg&usqp=CAU">
 
-## 👋 Hi, I’m Henriette Tuombe
-- ### 👀 I’m interested in Full Stack Development
-- ### 🌱 I’m currently learning Foundations of Computer Science and Software Engineering - WebStack
-- ### 💞️ I’m looking to collaborate on any open-source projects
-- ### 📫 How to reach me: h.tuombe@alustudent.com
-
 <!---
 henriettetuombe/henriettetuombe is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
